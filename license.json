@@ -1,0 +1,6 @@
+{
+  "industry-code-master": {
+    "status": "active",
+    "note": "Set status to revoked to disable installed copies of the skill."
+  }
+}
